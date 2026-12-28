@@ -1,0 +1,6 @@
+{
+  "name": "Space Robotech Services",
+  "description": "Advancing space exploration, satellite intelligence, autonomous robotics, and data science with Space Robotech Services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
